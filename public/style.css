@@ -104,3 +104,23 @@ header {
     background: #db3838;
     margin-left: 10px;
 }
+
+
+.header-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.github-link {
+    background: #333;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.github-link:hover {
+    background: #555;
+}
